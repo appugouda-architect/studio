@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "prod_lamp",
+      "description": "A modern desk lamp on a wooden desk.",
+      "imageUrl": "https://images.unsplash.com/photo-1551380701-5dd33d5b5d06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkZXNrJTIwbGFtcHxlbnwwfHx8fDE3Njk4ODcyNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk lamp"
+    },
+    {
+      "id": "prod_chair",
+      "description": "An ergonomic office chair in a bright room.",
+      "imageUrl": "https://images.unsplash.com/photo-1681418659069-eef28d44aeab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvZmZpY2UlMjBjaGFpcnxlbnwwfHx8fDE3Njk5NzA0OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office chair"
+    },
+    {
+      "id": "prod_keyboard",
+      "description": "A wireless mechanical keyboard with RGB lighting.",
+      "imageUrl": "https://images.unsplash.com/photo-1558050032-160f36233a07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWNoYW5pY2FsJTIwa2V5Ym9hcmR8ZW58MHx8fHwxNzY5OTM5MTI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanical keyboard"
+    },
+    {
+      "id": "prod_monitor",
+      "description": "A 4K ultrawide monitor displaying code.",
+      "imageUrl": "https://images.unsplash.com/photo-1434600171728-fd0c9ba2efe9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx1bHRyYXdpZGUlMjBtb25pdG9yfGVufDB8fHx8MTc2OTk1MTkyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ultrawide monitor"
+    },
+    {
+      "id": "prod_headphones",
+      "description": "A pair of sleek noise-cancelling headphones.",
+      "imageUrl": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFkcGhvbmVzfGVufDB8fHx8MTc2OTkxNjE4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones"
+    },
+    {
+      "id": "prod_notebook",
+      "description": "A smart notebook and a stylus pen.",
+      "imageUrl": "https://images.unsplash.com/photo-1754330895582-b2e65c630f7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWFydCUyMG5vdGVib29rfGVufDB8fHx8MTc2OTk3MTA5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart notebook"
+    },
+    {
+      "id": "prod_desk_organizer",
+      "description": "A wooden desk organizer with compartments.",
+      "imageUrl": "https://images.unsplash.com/photo-1553034545-32d4cd2168f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkZXNrJTIwb3JnYW5pemVyfGVufDB8fHx8MTc2OTk1MTI5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk organizer"
+    },
+    {
+      "id": "prod_mouse",
+      "description": "An ergonomic vertical mouse on a mousepad.",
+      "imageUrl": "https://images.unsplash.com/photo-1762681290718-0aaa0dd105df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlcmdvbm9taWMlMjBtb3VzZXxlbnwwfHx8fDE3Njk5MzkxMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ergonomic mouse"
+    }
+  ]
 }
